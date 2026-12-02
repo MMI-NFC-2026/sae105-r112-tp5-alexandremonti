@@ -11,3 +11,7 @@ li img {
     border: 2px solid black;
     border-radius: 5px;
 }
+
+#lightbox::backdrop {
+    background-color: rgba(139, 69, 19, 0.6);
+}

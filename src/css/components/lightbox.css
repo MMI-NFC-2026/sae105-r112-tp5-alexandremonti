@@ -15,6 +15,7 @@ li img {
 
 #lightbox::backdrop {
     background-color: rgba(139, 69, 19, 0.6);
+    animation: apparition 3s ease;
 }
 
 @keyframes agrandissement {
@@ -24,5 +25,15 @@ li img {
 
     to {
         transform: scale(1);
+    }
+}
+
+@keyframes apparition {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
     }
 }

@@ -2,7 +2,7 @@
 * Lightbox
 */
 
-li img {
+img[data-full-img] {
     cursor: pointer;
 }
 
@@ -10,17 +10,20 @@ li img {
     padding: 10px;
     border: 2px solid black;
     border-radius: 5px;
-    animation: agrandissement 600ms ease;
 }
 
-#lightbox::backdrop {
+#lightbox[open] {
+    animation: agrandissement 600ms;
+}
+
+dialog#lightbox::backdrop {
     background-color: rgba(139, 69, 19, 0.6);
-    animation: apparition 3s ease;
+    animation: apparition 3s;
 }
 
 @keyframes agrandissement {
     from {
-        transform: scale(0);
+        transform: scale(0.1);
     }
 
     to {

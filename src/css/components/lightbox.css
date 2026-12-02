@@ -1,3 +1,7 @@
 /**
 * Lightbox
 */
+
+li img {
+    cursor: pointer;
+}
